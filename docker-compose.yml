@@ -1,0 +1,14 @@
+services:
+  payments:
+    build: ./services/payments
+    env_file: .env
+    ports: ["127.0.0.1:8081:8081"]
+  agent:
+    build: ./services/agent
+    env_file: .env
+    environment:
+      PAYMENTS_URL: http://payments:8081
+      # "1" makes the primary model fail (failover check); empty = off
+      LLM_SIMULATE_GROQ_FAILURE: ${LLM_SIMULATE_GROQ_FAILURE:-}
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on: [payments]

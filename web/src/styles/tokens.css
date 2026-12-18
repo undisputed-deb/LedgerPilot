@@ -1,0 +1,13 @@
+:root {
+  --ink: #0A100E; --s1: #111A17; --s2: #17231F; --s3: #1E2F2A;
+  --line: rgba(234, 241, 236, 0.09); --line-2: rgba(234, 241, 236, 0.16);
+  --text: #EAF1EC; --text-2: #A9BBB2; --text-3: #81968C;
+  --action: #C6F432; --ok: #5DD6A2; --warn: #F2B544; --danger: #FF6B57; --cite: #7CB8FF;
+  --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-ui: 'Geist Variable', system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --r-ctl: 10px; --r-card: 16px; --r-panel: 24px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --raise-2: inset 0 1px 0 rgba(234, 241, 236, 0.06), 0 12px 32px -16px #000;
+  --raise-3: 0 40px 80px -24px #000;
+}
